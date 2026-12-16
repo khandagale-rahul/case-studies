@@ -1,7 +1,5 @@
 # Case study: Merging 10+ client apps into one multi-tenant Rails app
 
-Dec 16, 2026 · @rahul k
-
 ## Summary
 
 At PropertyPistol, I architected and led the move of 10+ separate client deployments (each with its own code copy and database) into one multi-tenant Ruby on Rails application with one codebase and one PostgreSQL database. Every change now goes into 1 codebase instead of 10+, and a new client is onboarded from the admin panel instead of a new deployment.
